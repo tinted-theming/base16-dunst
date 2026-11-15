@@ -1,0 +1,18 @@
+[global]
+frame_color = "#cdcecf"
+separator_color = "#cdcecf"
+
+[base16_low]
+    msg_urgency = "low"
+    background = "#39404f"
+    foreground = "#465780"
+
+[base16_normal]
+    msg_urgency = "normal"
+    background = "#444c5e"
+    foreground = "#cdcecf"
+
+[base16_critical]
+    msg_urgency = "critical"
+    background = "#bf616a"
+    foreground = "#abb1bb"
