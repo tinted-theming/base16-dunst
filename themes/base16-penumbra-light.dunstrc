@@ -1,18 +1,18 @@
 [global]
-frame_color = "#636363"
-separator_color = "#636363"
+frame_color = "#8b8b8b"
+separator_color = "#8b8b8b"
 
 [base16_low]
     msg_urgency = "low"
-    background = "#fff7ed"
-    foreground = "#bebebe"
+    background = "#dfd9d0"
+    foreground = "#b4b1ad"
 
 [base16_normal]
     msg_urgency = "normal"
-    background = "#f2e6d4"
-    foreground = "#636363"
+    background = "#d1ccc5"
+    foreground = "#8b8b8b"
 
 [base16_critical]
     msg_urgency = "critical"
-    background = "#ca736c"
-    foreground = "#303338"
+    background = "#bb626b"
+    foreground = "#5e6063"

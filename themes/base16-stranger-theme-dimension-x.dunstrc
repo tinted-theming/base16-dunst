@@ -14,5 +14,5 @@ separator_color = "#e8d5d5"
 
 [base16_critical]
     msg_urgency = "critical"
-    background = "#ff55aa"
+    background = "#ff6b6b"
     foreground = "#f4e1e1"
